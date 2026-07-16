@@ -1,0 +1,45 @@
+{
+    "author": "Steven Olmsted <steven.olmsted@ibigroup.com>",
+    "bugs": "https://github.com/ibi-group/isotropic-lexer/issues",
+    "dependencies": {
+        "isotropic-later": "~0.14.0",
+        "isotropic-make": "~0.13.1"
+    },
+    "description": "Split a string by a bunch of other strings",
+    "devDependencies": {
+        "fs-extra": "~11.3.6",
+        "isotropic-dev-dependencies": "~0.3.1"
+    },
+    "engines": {
+        "node": "^26.5.0",
+        "npm": "^11.17.0"
+    },
+    "files": [
+        "lib"
+    ],
+    "homepage": "https://github.com/ibi-group/isotropic-lexer",
+    "keywords": [
+        "isotropic",
+        "lexeme",
+        "lexer",
+        "slexer",
+        "split",
+        "string",
+        "tokenizer",
+        "tokens"
+    ],
+    "license": "BSD-3-Clause",
+    "main": "lib/lexer.js",
+    "name": "isotropic-lexer",
+    "repository": "github:ibi-group/isotropic-lexer",
+    "scripts": {
+        "lint": "eslint eslint.config.js lib test",
+        "posttest": "c8 -c ./node_modules/isotropic-dev-dependencies/config/c8.json check-coverage",
+        "prepare": "node ./node_modules/isotropic-dev-dependencies/lib/install-git-hooks.js",
+        "prepublishOnly": "npm test",
+        "pretest": "npm run lint",
+        "test": "c8 -c ./node_modules/isotropic-dev-dependencies/config/c8.json node --test"
+    },
+    "type": "module",
+    "version": "0.0.0"
+}
