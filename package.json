@@ -2,13 +2,13 @@
     "author": "Steven Olmsted <steven.olmsted@ibigroup.com>",
     "bugs": "https://github.com/ibi-group/isotropic-lexer/issues",
     "dependencies": {
-        "isotropic-later": "~0.14.0",
-        "isotropic-make": "~0.13.1"
+        "isotropic-later": "~0.15.0",
+        "isotropic-make": "~0.14.0"
     },
     "description": "Split a string by a bunch of other strings",
     "devDependencies": {
         "fs-extra": "~11.3.6",
-        "isotropic-dev-dependencies": "~0.3.1"
+        "isotropic-dev-dependencies": "~0.4.0"
     },
     "engines": {
         "node": "^26.5.0",
@@ -41,5 +41,5 @@
         "test": "c8 -c ./node_modules/isotropic-dev-dependencies/config/c8.json node --test"
     },
     "type": "module",
-    "version": "0.0.0"
+    "version": "0.1.0"
 }
