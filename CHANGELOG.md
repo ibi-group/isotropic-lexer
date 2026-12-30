@@ -1,5 +1,19 @@
 # isotropic-lexer Changelog
 
+## 0.1.2 - 2026-12-29
+
+### Changed
+
+- Fixed the license link in the README. It pointed to a file that doesn't exist.
+- Recommends `node ^26.15.1` / `npm ^11.21.3`.
+
+### Internal
+
+- `fs-extra` bumped to `~11.4.1`. It's only used by the tests.
+- The `lint` script includes `package.json`.
+
+No runtime behavior changed in this release.
+
 ## 0.1.1 - 2026-08-23
 
 ### Changed
